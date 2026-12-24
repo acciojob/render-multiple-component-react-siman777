@@ -32,3 +32,6 @@ const data = [
     description: "A personal website showcasing skills, projects, and achievements."
   }
 ];
+
+export default data;
+
